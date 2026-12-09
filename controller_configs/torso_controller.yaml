@@ -1,9 +1,0 @@
-torso_controller:
-  ros__parameters:
-    joints:
-      - torso_lift_joint
-    command_interfaces:
-      - position
-    state_interfaces:
-      - position
-      - velocity
